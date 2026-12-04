@@ -5,7 +5,7 @@
   fill="none"
   xmlns="http://www.w3.org/2000/svg"
   role="img"
-  aria-label="Top Languages by Repository Byte Size: TypeScript 51.4%, HTML 27.3%, JavaScript 17.3%, CSS / Other 4.0%"
+  aria-label="Top Languages by Repository Byte Size: TypeScript 51.5%, HTML 27.2%, JavaScript 17.3%, CSS / Other 4.0%"
 >
   <style>
     .hdr {
@@ -45,8 +45,8 @@
   <!-- Segmented Brutalist Bar -->
   <g transform="translate(22, 62)">
     <rect x="3" y="3" width="413" height="22" fill="#000000" />
-    <rect x="0.00" y="0" width="212.28" height="22" fill="#FFE500" stroke="#000000" stroke-width="2.5" />
-    <rect x="212.28" y="0" width="112.75" height="22" fill="#62D8F9" stroke="#000000" stroke-width="2.5" />
+    <rect x="0.00" y="0" width="212.69" height="22" fill="#FFE500" stroke="#000000" stroke-width="2.5" />
+    <rect x="212.69" y="0" width="112.34" height="22" fill="#62D8F9" stroke="#000000" stroke-width="2.5" />
     <rect x="325.03" y="0" width="71.45" height="22" fill="#FF689B" stroke="#000000" stroke-width="2.5" />
     <rect x="396.48" y="0" width="16.52" height="22" fill="#A6ECD3" stroke="#000000" stroke-width="2.5" />
   </g>
@@ -59,7 +59,7 @@
         <rect x="0" y="0" width="198" height="34" fill="#F5F0E8" stroke="#000000" stroke-width="2.5" />
         <rect x="0" y="0" width="28" height="34" fill="#FFE500" stroke="#000000" stroke-width="2.5" />
         <text x="38" y="22" class="lang-name">TypeScript</text>
-        <text x="188" y="22" text-anchor="end" class="lang-percent">51.4%</text>
+        <text x="188" y="22" text-anchor="end" class="lang-percent">51.5%</text>
       </g>
       <g transform="translate(0, 44)">
         <rect x="3" y="3" width="198" height="34" fill="#000000" />
@@ -74,7 +74,7 @@
         <rect x="0" y="0" width="198" height="34" fill="#F5F0E8" stroke="#000000" stroke-width="2.5" />
         <rect x="0" y="0" width="28" height="34" fill="#62D8F9" stroke="#000000" stroke-width="2.5" />
         <text x="38" y="22" class="lang-name">HTML</text>
-        <text x="188" y="22" text-anchor="end" class="lang-percent">27.3%</text>
+        <text x="188" y="22" text-anchor="end" class="lang-percent">27.2%</text>
       </g>
       <g transform="translate(215, 44)">
         <rect x="3" y="3" width="198" height="34" fill="#000000" />
