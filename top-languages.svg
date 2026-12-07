@@ -5,7 +5,7 @@
   fill="none"
   xmlns="http://www.w3.org/2000/svg"
   role="img"
-  aria-label="Top Languages by Repository Byte Size: TypeScript 52.0%, HTML 26.9%, JavaScript 17.0%, CSS / Other 4.1%"
+  aria-label="Top Languages by Repository Byte Size: TypeScript 52.0%, HTML 26.8%, JavaScript 17.0%, CSS / Other 4.2%"
 >
   <style>
     .hdr {
@@ -46,9 +46,9 @@
   <g transform="translate(22, 62)">
     <rect x="3" y="3" width="413" height="22" fill="#000000" />
     <rect x="0.00" y="0" width="214.76" height="22" fill="#FFE500" stroke="#000000" stroke-width="2.5" />
-    <rect x="214.76" y="0" width="111.1" height="22" fill="#62D8F9" stroke="#000000" stroke-width="2.5" />
-    <rect x="325.86" y="0" width="70.21" height="22" fill="#FF689B" stroke="#000000" stroke-width="2.5" />
-    <rect x="396.07" y="0" width="16.93" height="22" fill="#A6ECD3" stroke="#000000" stroke-width="2.5" />
+    <rect x="214.76" y="0" width="110.68" height="22" fill="#62D8F9" stroke="#000000" stroke-width="2.5" />
+    <rect x="325.44" y="0" width="70.21" height="22" fill="#FF689B" stroke="#000000" stroke-width="2.5" />
+    <rect x="395.65" y="0" width="17.35" height="22" fill="#A6ECD3" stroke="#000000" stroke-width="2.5" />
   </g>
 
   <!-- 2x2 Brutalist Language Blocks -->
@@ -74,14 +74,14 @@
         <rect x="0" y="0" width="198" height="34" fill="#F5F0E8" stroke="#000000" stroke-width="2.5" />
         <rect x="0" y="0" width="28" height="34" fill="#62D8F9" stroke="#000000" stroke-width="2.5" />
         <text x="38" y="22" class="lang-name">HTML</text>
-        <text x="188" y="22" text-anchor="end" class="lang-percent">26.9%</text>
+        <text x="188" y="22" text-anchor="end" class="lang-percent">26.8%</text>
       </g>
       <g transform="translate(215, 44)">
         <rect x="3" y="3" width="198" height="34" fill="#000000" />
         <rect x="0" y="0" width="198" height="34" fill="#F5F0E8" stroke="#000000" stroke-width="2.5" />
         <rect x="0" y="0" width="28" height="34" fill="#A6ECD3" stroke="#000000" stroke-width="2.5" />
         <text x="38" y="22" class="lang-name">CSS / Other</text>
-        <text x="188" y="22" text-anchor="end" class="lang-percent">4.1%</text>
+        <text x="188" y="22" text-anchor="end" class="lang-percent">4.2%</text>
       </g>
   </g>
 </svg>
